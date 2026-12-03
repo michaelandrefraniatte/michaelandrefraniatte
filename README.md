@@ -9,3 +9,5 @@
   
 **• License:** Not open source, not free of charge to use.  
   
+[![Donate with PayPal](Donate.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZVLAT9P984B38)  
+  
